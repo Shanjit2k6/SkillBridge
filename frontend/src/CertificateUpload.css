@@ -1,0 +1,334 @@
+/* CertificateUpload.css */
+
+.cert-container {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/* ---------- Upload Card ---------- */
+.cert-upload-card {
+    background: var(--card-bg, #fff);
+    border: 1px solid var(--border-color, #e2e8f0);
+    border-radius: 20px;
+    padding: 28px;
+}
+
+.cert-card-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.cert-icon {
+    font-size: 36px;
+    flex-shrink: 0;
+}
+
+.cert-card-title {
+    margin: 0 0 4px 0;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text-primary, #1e293b);
+}
+
+.cert-card-sub {
+    margin: 0;
+    font-size: 13px;
+    color: var(--text-secondary, #64748b);
+    line-height: 1.5;
+}
+
+/* ---------- Form ---------- */
+.cert-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.cert-form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+@media (max-width: 600px) {
+    .cert-form-row { grid-template-columns: 1fr; }
+}
+
+.cert-input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.cert-input-group label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-secondary, #64748b);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.cert-input {
+    padding: 10px 14px;
+    border: 1px solid var(--border-color, #e2e8f0);
+    border-radius: 10px;
+    font-size: 14px;
+    background: var(--body-bg, #f8fafc);
+    color: var(--text-primary, #1e293b);
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.cert-input:focus {
+    border-color: #2e67f8;
+    background: #fff;
+}
+
+/* ---------- Drop Zone ---------- */
+.cert-dropzone {
+    border: 2px dashed var(--text-secondary);
+    border-radius: 14px;
+    padding: 32px;
+    text-align: center;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.2s;
+    background: var(--body-bg, #f8fafc);
+    color: var(--text-secondary, #64748b);
+    font-size: 14px;
+}
+
+.cert-dropzone.drag-over {
+    border-color: #2e67f8;
+    background: #eff6ff;
+}
+
+.cert-dropzone.file-selected {
+    border-color: #10b981;
+    background: #f0fdf4;
+}
+
+.cert-upload-icon, .cert-file-icon {
+    font-size: 32px;
+    line-height: 1;
+}
+
+.cert-file-name {
+    color: var(--text-primary, #1e293b);
+    font-size: 14px;
+}
+
+.cert-file-size, .cert-file-hint {
+    font-size: 12px;
+    color: #94a3b8;
+}
+
+/* ---------- Upload Button ---------- */
+.cert-upload-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 13px;
+    background: linear-gradient(135deg, #2e67f8, #7c3aed);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.2s, transform 0.1s;
+}
+
+.cert-upload-btn:hover { opacity: 0.92; transform: translateY(-1px); }
+.cert-upload-btn:disabled { opacity: 0.65; cursor: not-allowed; transform: none; }
+
+.cert-btn-spinner {
+    width: 16px; height: 16px;
+    border: 2px solid rgba(255,255,255,0.4);
+    border-top-color: white;
+    border-radius: 50%;
+    display: inline-block;
+    animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* ---------- Result Panel ---------- */
+.cert-result {
+    border-radius: 14px;
+    padding: 20px;
+    margin-top: 4px;
+}
+
+.cert-result.result-verified {
+    background: #f0fdf4;
+    border: 1px solid #bbf7d0;
+}
+
+.cert-result.result-rejected {
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+}
+
+.cert-result-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.cert-result-header strong {
+    font-size: 15px;
+    color: var(--text-primary, #1e293b);
+    display: block;
+}
+
+.cert-result-msg {
+    font-size: 13px;
+    color: var(--text-secondary, #64748b);
+    margin: 4px 0 0;
+}
+
+.cert-skills-extracted {
+    margin-bottom: 12px;
+}
+
+.cert-skills-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #64748b;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.cert-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.cert-tag {
+    padding: 4px 12px;
+    background: #dbeafe;
+    color: #1d4ed8;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.cert-tag-small {
+    padding: 2px 8px;
+    font-size: 11px;
+}
+
+.cert-score-bar {
+    font-size: 13px;
+    color: var(--text-secondary, #64748b);
+}
+
+.cert-score-track {
+    margin-top: 4px;
+    height: 6px;
+    background: #e2e8f0;
+    border-radius: 99px;
+    overflow: hidden;
+}
+
+.cert-score-fill {
+    height: 100%;
+    border-radius: 99px;
+    transition: width 0.6s ease;
+}
+
+/* ---------- List Card ---------- */
+.cert-list-card {
+    background: var(--card-bg, #fff);
+    border: 1px solid var(--border-color, #e2e8f0);
+    border-radius: 20px;
+    padding: 28px;
+}
+
+.cert-list-title {
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--text-primary, #1e293b);
+    margin: 0 0 20px 0;
+}
+
+.cert-empty {
+    text-align: center;
+    padding: 40px 20px;
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+.cert-items {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.cert-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 16px;
+    background: var(--body-bg, #f8fafc);
+    border-radius: 12px;
+    border: 1px solid var(--border-color, #e2e8f0);
+    gap: 12px;
+}
+
+.cert-item-left {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    flex: 1;
+}
+
+.cert-doc-icon {
+    font-size: 28px;
+    flex-shrink: 0;
+}
+
+.cert-item-title {
+    font-size: 14px;
+    color: var(--text-primary, #1e293b);
+    display: block;
+}
+
+.cert-item-sub {
+    font-size: 12px;
+    color: #94a3b8;
+    display: block;
+    margin-top: 2px;
+}
+
+.cert-item-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 6px;
+    flex-shrink: 0;
+}
+
+.cert-status-badge {
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 99px;
+    border: 1px solid currentColor;
+    white-space: nowrap;
+}
+
+.cert-score-mini {
+    font-size: 11px;
+    color: #94a3b8;
+}

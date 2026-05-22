@@ -1,0 +1,156 @@
+/* BrowseFreelancers.css */
+.freelancer-full-card {
+    background: rgba(255, 255, 255, 0.05); /* Glass */
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    margin-bottom: 24px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.freelancer-full-card:hover {
+    border-color: rgba(255, 255, 255, 0.3);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    transform: translateY(-4px);
+    background: rgba(255, 255, 255, 0.08); /* Hover glass */
+}
+
+.f-card-main {
+    padding: 32px;
+    display: flex;
+    gap: 24px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.f-avatar-large {
+    width: 64px;
+    height: 64px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 24px;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+.f-details {
+    flex: 1;
+}
+
+.f-title-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 8px;
+}
+
+.f-name {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--white);
+}
+
+.f-role {
+    font-size: 13px;
+    color: var(--text-secondary);
+    margin-top: 4px;
+    display: block;
+}
+
+.f-meta-row {
+    display: flex;
+    gap: 16px;
+    font-size: 13px;
+    color: #94a3b8;
+    margin-bottom: 16px;
+}
+
+.f-bio {
+    font-size: 14px;
+    color: var(--text-secondary);
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.f-skills-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.f-match-score-card {
+    background: rgba(255, 255, 255, 0.05); /* Deep Glass */
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 16px;
+    border-radius: 12px;
+    text-align: center;
+    min-width: 90px;
+    align-self: flex-start;
+    transition: all 0.3s ease;
+}
+
+.f-match-val {
+    font-size: 28px;
+    font-weight: 800;
+    color: #3b82f6;
+}
+
+.f-match-lab {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--text-secondary);
+    text-transform: uppercase;
+}
+
+.f-card-bottom {
+    padding: 20px 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.2); /* Deep translucent separation */
+}
+
+.f-actions {
+    display: flex;
+    gap: 12px;
+}
+
+.filter-label {
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--text-secondary);
+    margin-bottom: 16px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.filter-options-col {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.filter-option {
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #f1f5f9;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.filter-option:hover {
+    color: var(--white);
+    transform: translateX(2px);
+}
+
+.filter-option input {
+    accent-color: #2e67f8;
+}

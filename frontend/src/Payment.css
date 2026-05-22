@@ -1,0 +1,308 @@
+/* Payment.css */
+
+.checkout-header-new {
+    margin-bottom: 40px;
+}
+
+.checkout-content-grid {
+    display: grid;
+    grid-template-columns: 480px 1fr;
+    gap: 32px;
+    align-items: start;
+}
+
+.card-title-med {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 24px;
+}
+
+/* Order Summary Card */
+.checkout-order-summary-card {
+    background: var(--card-bg);
+    backdrop-filter: blur(15px);
+    padding: 32px;
+    border-radius: 16px;
+    border: 1px solid var(--border-color);
+    color: var(--text-primary);
+    transition: all 0.3s ease;
+}
+
+.summary-service-box {
+    margin-bottom: 32px;
+}
+
+.label-tiny {
+    font-size: 11px;
+    color: var(--text-secondary);
+    text-transform: uppercase;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.service-name-bold {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.summary-line-item {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin-bottom: 16px;
+}
+
+.summary-total-footer {
+    border-top: 1px solid #f1f5f9;
+    margin-top: 24px;
+    padding-top: 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.summary-total-footer span {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--white);
+}
+
+.summary-total-footer .total-val {
+    font-size: 24px;
+    font-weight: 800;
+    color: #2e67f8;
+}
+
+.secure-ai-banner {
+    background: var(--glass-bg);
+    backdrop-filter: blur(5px);
+    padding: 20px;
+    border-radius: 12px;
+    display: flex;
+    gap: 16px;
+    margin-top: 32px;
+    color: var(--text-primary);
+    border: 1px solid var(--glass-border);
+}
+
+/* Payment Method Card */
+.payment-method-card {
+    background: var(--card-bg);
+    backdrop-filter: blur(15px);
+    padding: 32px;
+    border-radius: 16px;
+    border: 1px solid var(--border-color);
+    color: var(--text-primary);
+    transition: all 0.3s ease;
+}
+
+.payment-tabs-row {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 40px;
+}
+
+.payment-tab-item {
+    flex: 1;
+    padding: 24px 16px;
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    text-align: center;
+    cursor: pointer;
+    background: var(--card-bg);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.payment-tab-item:hover {
+    border-color: #2e67f8;
+    background: rgba(46, 103, 248, 0.05);
+    transform: translateY(-2px);
+}
+
+.payment-tab-item.active {
+    background: #2e67f8;
+    border-color: #2e67f8;
+    color: white;
+    box-shadow: 0 10px 20px rgba(46, 103, 248, 0.2);
+}
+
+.tab-icon {
+    font-size: 28px;
+}
+
+.payment-tab-item span {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--text-secondary);
+}
+
+.payment-tab-item.active span {
+    color: white;
+}
+
+/* Forms */
+.form-group-payment {
+    margin-bottom: 24px;
+}
+
+.form-group-payment label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: #94a3b8;
+    margin-bottom: 8px;
+}
+
+.payment-input {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid var(--glass-border);
+    background: var(--glass-bg);
+    border-radius: 8px;
+    font-size: 14px;
+    color: var(--text-primary);
+    backdrop-filter: blur(5px);
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.payment-input:focus {
+    border-color: rgba(255, 255, 255, 0.5);
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.payment-row-split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.payment-consent-text {
+    font-size: 11px;
+    color: #94a3b8;
+    text-align: center;
+    margin: 32px 0;
+    line-height: 1.5;
+}
+
+.payment-actions-footer {
+    display: flex;
+    gap: 16px;
+}
+
+.btn-confirm-payment {
+    flex: 2;
+    background: #2e67f8;
+    color: #fff;
+    border: none;
+    padding: 16px;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-confirm-payment:hover {
+    background: #1d4ed8;
+}
+
+.btn-confirm-payment:disabled {
+    background: #94a3b8;
+    cursor: wait;
+    opacity: 0.7;
+}
+
+.btn-cancel-payment {
+    flex: 1;
+    background: var(--glass-bg);
+    color: var(--text-secondary);
+    border: 1px solid var(--glass-border);
+    padding: 16px;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 15px;
+    backdrop-filter: blur(5px);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.btn-cancel-payment:hover {
+    background: rgba(255, 255, 255, 0.2);
+    color: var(--white);
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+/* PayPal & Crypto Views */
+.paypal-redirect-view,
+.crypto-coming-soon-view {
+    text-align: center;
+    padding: 60px 0;
+}
+
+.btn-paypal-continue {
+    background: #0070ba;
+    color: #fff;
+    border: none;
+    padding: 14px 48px;
+    border-radius: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-paypal-continue:hover {
+    background: #005ea6;
+}
+
+.btn-not-available {
+    background: #f1f5f9;
+    color: #94a3b8;
+    border: none;
+    padding: 14px 48px;
+    border-radius: 12px;
+    font-weight: 600;
+    cursor: not-allowed;
+}
+
+/* Responsive Payment */
+@media (max-width: 1024px) {
+    .checkout-content-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .checkout-order-summary-card {
+        order: -1;
+        /* Show summary first on mobile */
+    }
+}
+
+@media (max-width: 600px) {
+    .payment-tabs-row {
+        flex-direction: column;
+    }
+
+    .payment-row-split {
+        grid-template-columns: 1fr;
+    }
+
+    .payment-actions-footer {
+        flex-direction: column;
+    }
+
+    .btn-confirm-payment,
+    .btn-cancel-payment {
+        width: 100%;
+    }
+
+    .checkout-order-summary-card,
+    .payment-method-card {
+        padding: 24px;
+    }
+}

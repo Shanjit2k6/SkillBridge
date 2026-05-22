@@ -1,0 +1,302 @@
+/* PostJob.css */
+.post-job-card {
+    background: var(--card-bg);
+    backdrop-filter: blur(15px);
+    padding: 48px;
+    border-radius: 24px;
+    border: 1px solid var(--border-color);
+    margin-bottom: 40px;
+    box-shadow: var(--card-shadow);
+    transition: all 0.3s ease;
+}
+
+.post-job-card:hover {
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.form-group {
+    margin-bottom: 24px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-secondary);
+    margin-bottom: 10px;
+}
+
+.input-with-icon {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.form-input-large:focus {
+    border-color: #2e67f8;
+    background: var(--card-bg);
+}
+
+select.form-input-large {
+    appearance: none;
+    cursor: pointer;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%2364748b'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M19 9l-7 7-7-7'%3E%3C/path%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 16px center;
+    background-size: 16px;
+    padding-right: 48px;
+}
+
+
+
+.ai-post-matching-banner {
+    background: rgba(59, 130, 246, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(59, 130, 246, 0.2);
+    padding: 24px;
+    border-radius: 12px;
+    margin-bottom: 32px;
+    color: var(--text-primary);
+}
+
+.form-actions-row {
+    display: flex;
+    gap: 16px;
+    margin-top: 40px;
+}
+
+.postjob-sidebars {
+    width: 320px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.sidebar-info-card {
+    background: var(--glass-bg);
+    backdrop-filter: blur(15px);
+    padding: 28px;
+    border-radius: 20px;
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--card-shadow);
+    transition: all 0.3s ease;
+}
+
+.sidebar-info-card:hover {
+    background: var(--glass-bg);
+}
+
+.success-tips-card {
+    background: rgba(16, 185, 129, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(16, 185, 129, 0.2);
+}
+
+.success-tips-card h4 {
+    color: #10b981;
+    margin-top: 0;
+}
+
+.tip-item {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.tip-item:last-child {
+    margin-bottom: 0;
+}
+
+.tip-num {
+    width: 20px;
+    height: 20px;
+    background: #10b981;
+    color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+.tip-item p {
+    margin: 0;
+    font-size: 13px;
+    color: var(--text-secondary);
+    line-height: 1.4;
+}
+
+.pro-tips-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.pro-tips-list li {
+    font-size: 12px;
+    color: var(--text-secondary);
+    margin-bottom: 12px;
+    position: relative;
+    padding-left: 20px;
+}
+
+.pro-tips-list li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: #2e67f8;
+    font-weight: 700;
+}
+
+.visibility-meter-box {
+    margin-top: 16px;
+}
+
+.meter-bg {
+    height: 8px;
+    background: var(--glass-bg);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.meter-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+}
+
+.insight-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--glass-border);
+}
+
+.insight-label {
+    font-size: 12px;
+    color: var(--text-secondary);
+}
+
+.insight-val {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+
+
+.post-job-footer {
+    display: flex;
+    gap: 20px;
+    padding: 24px;
+    border-top: 1px solid var(--glass-border);
+    margin-top: 40px;
+}
+
+.footer-stat {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-stat strong {
+    font-size: 18px;
+    color: var(--text-primary);
+}
+
+.footer-stat span {
+    font-size: 12px;
+    color: var(--text-secondary);
+}
+
+/* Responsive Post Job */
+@media (max-width: 1024px) {
+    .dashboard-content-wrapper {
+        flex-direction: column;
+    }
+
+    .postjob-sidebars {
+        width: 100%;
+        order: -1;
+        /* Show tips above on mobile */
+    }
+
+    .post-job-card {
+        padding: 24px;
+    }
+}
+
+@media (max-width: 600px) {
+    .form-actions-row {
+        flex-direction: column;
+    }
+
+    .form-actions-row button {
+        width: 100%;
+    }
+}
+
+/* Professional Toast Overlay */
+.custom-toast-overlay {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10000;
+    background: rgba(15, 23, 42, 0.4);
+    backdrop-filter: blur(8px);
+    animation: fadeIn 0.3s ease forwards;
+}
+
+.custom-toast {
+    background: var(--card-bg);
+    padding: 32px 48px;
+    border-radius: 24px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    animation: slideUp 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+    border: 1px solid var(--border-color);
+    text-align: center;
+    max-width: 400px;
+}
+
+.toast-icon-circle {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.custom-toast.success .toast-icon-circle {
+    background: rgba(16, 185, 129, 0.1);
+    color: #10b981;
+    border: 1px solid rgba(16, 185, 129, 0.2);
+}
+
+.custom-toast.error .toast-icon-circle {
+    background: rgba(239, 68, 68, 0.1);
+    color: #ef4444;
+    border: 1px solid rgba(239, 68, 68, 0.2);
+}
+
+.toast-msg {
+    font-size: 15px;
+    color: var(--text-primary);
+}
+
+@keyframes fadeIn { 
+    from { opacity: 0; } 
+    to { opacity: 1; } 
+}
+@keyframes slideUp { 
+    from { transform: translateY(40px) scale(0.95); opacity: 0; } 
+    to { transform: translateY(0) scale(1); opacity: 1; } 
+}

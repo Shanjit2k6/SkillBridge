@@ -1,0 +1,323 @@
+/* AdminLogin.css */
+
+/* Use a specific scope to avoid polluting global namespace if possible, 
+   though simpler here to just use unique class names */
+
+.admin-login-container {
+    display: flex;
+    min-height: 100vh;
+    font-family: 'Inter', sans-serif;
+    overflow: hidden;
+}
+
+/* Left Side - Red Theme */
+.admin-left {
+    flex: 1;
+    background: linear-gradient(135deg, #b91c1c 0%, #7f1d1d 100%);
+    /* Red gradient */
+    color: #ffffff;
+    padding: 80px 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.admin-left::before {
+    content: '';
+    position: absolute;
+    top: -100px;
+    left: -100px;
+    width: 400px;
+    height: 400px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 50%;
+    filter: blur(80px);
+}
+
+.admin-logo-area {
+    margin-bottom: 60px;
+}
+
+.admin-title-group {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.admin-shield-icon {
+    font-size: 40px;
+    background: rgba(255, 255, 255, 0.2);
+    width: 80px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.admin-left h2 {
+    font-size: 42px;
+    font-weight: 700;
+    margin: 0;
+    letter-spacing: -0.5px;
+}
+
+.admin-left>p {
+    font-size: 16px;
+    opacity: 0.9;
+    max-width: 450px;
+    margin-bottom: 50px;
+    line-height: 1.6;
+}
+
+.admin-feature-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.admin-feature-item {
+    display: flex;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: 20px 24px;
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.admin-feature-item:hover {
+    transform: translateX(10px);
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.admin-feature-icon {
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, #ef4444, #dc2626);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    margin-right: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.admin-feature-text strong {
+    display: block;
+    font-size: 16px;
+    margin-bottom: 4px;
+}
+
+.admin-feature-text span {
+    font-size: 13px;
+    opacity: 0.8;
+}
+
+
+/* Right Side - Form */
+.admin-right {
+    flex: 1.2;
+    background: rgba(15, 23, 42, 0.6);
+    backdrop-filter: blur(15px);
+    border-left: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+}
+
+.admin-login-box {
+    width: 100%;
+    max-width: 480px;
+}
+
+.admin-header {
+    text-align: center;
+    /* Per design */
+    margin-bottom: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    /* Changed to left align to match image? Image shows centered header in form actually? No, it looks left aligned relative to form fields but form is centered. Let's stick to standard left align for form. */
+    align-items: stretch;
+}
+
+.admin-header h3 {
+    font-size: 28px;
+    color: #fff;
+    margin: 10px 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.lock-icon {
+    font-size: 28px;
+}
+
+.admin-header p {
+    color: var(--text-secondary);
+    margin: 0;
+}
+
+.demo-credentials {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(5px);
+    border: 1px solid rgba(252, 211, 77, 0.6);
+    padding: 16px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    font-size: 13px;
+    color: #fcd34d;
+}
+
+.demo-credentials strong {
+    display: block;
+    margin-bottom: 8px;
+    color: #fde68a;
+    font-weight: 700;
+}
+
+.u-row {
+    margin-bottom: 4px;
+}
+
+.role-tag {
+    background: rgba(251, 191, 36, 0.2);
+    padding: 2px 8px;
+    border-radius: 6px;
+    font-family: monospace;
+    font-weight: 700;
+    color: #fcd34d;
+    border: 1px solid rgba(251, 191, 36, 0.3);
+}
+
+.admin-form-group {
+    margin-bottom: 24px;
+}
+
+.admin-form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #e2e8f0;
+    margin-bottom: 8px;
+}
+
+.admin-input {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+    font-size: 15px;
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    backdrop-filter: blur(5px);
+    transition: all 0.3s ease;
+}
+
+.admin-input:focus {
+    outline: none;
+    background: rgba(255, 255, 255, 0.15);
+    border-color: #ef4444;
+    box-shadow: 0 0 0 4px rgba(239, 68, 68, 0.2);
+}
+
+.btn-admin-login {
+    width: 100%;
+    background: #dc2626;
+    color: white;
+    padding: 16px;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    margin-top: 10px;
+    box-shadow: 0 4px 12px rgba(220, 38, 38, 0.3);
+}
+
+.btn-admin-login:hover {
+    background: #b91c1c;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(220, 38, 38, 0.4);
+}
+
+.btn-back-home {
+    width: 100%;
+    margin-top: 20px;
+    padding: 14px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+    color: var(--text-secondary);
+    font-weight: 600;
+    backdrop-filter: blur(5px);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.btn-back-home:hover {
+    background: rgba(255, 255, 255, 0.2);
+    color: #fff;
+}
+
+.security-alert {
+    margin-top: 30px;
+    background: rgba(239, 68, 68, 0.1);
+    border: 1px solid rgba(239, 68, 68, 0.2);
+    color: #f87171;
+    padding: 16px;
+    border-radius: 12px;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    text-align: center;
+    backdrop-filter: blur(5px);
+}
+
+/* Light Theme Overrides */
+.light-theme .admin-right {
+    background: rgba(255, 255, 255, 0.8) !important;
+    border-left: 1px solid var(--border-color);
+}
+
+.light-theme .admin-header h3,
+.light-theme .admin-form-group label,
+.light-theme .admin-input {
+    color: var(--text-primary) !important;
+}
+
+.light-theme .admin-header p {
+    color: var(--text-secondary) !important;
+}
+
+.light-theme .admin-input {
+    background: var(--white) !important;
+    border-color: var(--border-color) !important;
+}
+
+.light-theme .btn-back-home {
+    background: var(--white);
+    border-color: var(--border-color);
+    color: var(--text-secondary);
+}
+
+.light-theme .btn-back-home:hover {
+    background: #f1f5f9;
+    color: var(--text-primary);
+}
